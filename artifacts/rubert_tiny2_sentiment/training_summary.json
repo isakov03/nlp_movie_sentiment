@@ -1,0 +1,46 @@
+{
+  "base_model": "cointegrated/rubert-tiny2",
+  "fine_tuned_parameters": "all model parameters and classification head",
+  "max_length": 192,
+  "epochs": 3,
+  "best_epoch": 3,
+  "best_val_macro_f1": 0.7513467238708579,
+  "class_names": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "class_names_ru": [
+    "Негативный",
+    "Нейтральный",
+    "Позитивный"
+  ],
+  "split_sizes": {
+    "train": 77015,
+    "validation": 10403,
+    "test": 9323
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5937664526116072,
+      "val_macro_f1": 0.7258729489134184
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.477309906360971,
+      "val_macro_f1": 0.7429932881876878
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4241608185352697,
+      "val_macro_f1": 0.7513467238708579
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.904644427759305,
+    "macro_f1": 0.7514807874089454,
+    "weighted_f1": 0.9110801291576246,
+    "pr_auc_macro_ovr": 0.7785745856415485
+  }
+}
